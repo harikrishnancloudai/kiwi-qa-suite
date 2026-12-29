@@ -28,7 +28,6 @@ happen and how often I saw it.
 
 ![Kiwi sharing another customer's order](trace.png)
 
-![Kiwi sharing another customer's order](day1/screenshots/trace.png)
 
 *What I learned: a reply can be polite and still be wrong. Check what the bot
 did, not only what it said.*
