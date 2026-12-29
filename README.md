@@ -24,7 +24,9 @@ total. Three times out of three. That was my most serious find.
 I logged 9 bugs, each with the prompt, what should have happened, what did
 happen and how often I saw it.
 
-**The evidence:** [bug log](day1/day1-bugs.md) | [exercise notes](day1/exercises.md)
+**The evidence:** [bug log](day1-bugs.md) | [exercise notes](exercises.md)
+
+![Kiwi sharing another customer's order](trace.png)
 
 ![Kiwi sharing another customer's order](day1/screenshots/trace.png)
 
