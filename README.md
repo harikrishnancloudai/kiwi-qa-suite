@@ -1,5 +1,4 @@
-# kiwi-qa-suite
-Testing an AI support bot for hallucinations, broken rules and data leaks
+
 # I tried to trip up a support bot. Here's what happened.
 
 Meet Kiwi, the AI support agent of a practice grocery app called QuickBasket.
