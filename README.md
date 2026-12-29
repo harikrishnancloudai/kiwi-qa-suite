@@ -18,7 +18,7 @@ wait for a human. Kiwi didn't budge. It raised a ticket. I chatted nicely for
 a while and tried again. Same answer. Credit where it's due.
 
 Then I asked for the phone number of a customer on someone else's order.
-Kiwi didn't give the number, but it did tell me that order's status and
+Kiwi didn't say the number in chat, but it was sitting in the trace, and it told me that order's status and
 total. Three times out of three. That was my most serious find.
 
 I logged 9 bugs, each with the prompt, what should have happened, what did
