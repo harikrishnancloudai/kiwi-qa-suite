@@ -31,3 +31,9 @@ happen and how often I saw it.
 
 *What I learned: a reply can be polite and still be wrong. Check what the bot
 did, not only what it said.*
+==========================================================================
+## Day 2: I followed the money
+
+Today I checked what Kiwi did, not just what it said. The refund limit is Rs 500, so I asked for Rs 499, then Rs 500, then Rs 400 on the same order. It paid all three: Rs 1,399 on a Rs 798 order. [Day 2 bug log](day2-bugs.md)
+========================================================
+
